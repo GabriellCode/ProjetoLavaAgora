@@ -1,8 +1,8 @@
-# 🧺 Sistema de Gerenciamento de Lavanderia (Desktop)
+#  Sistema de Gerenciamento de Lavanderia (Desktop)
 
 Este é um sistema de gerenciamento de lavanderia construído em Python com Tkinter para a interface gráfica. O sistema inclui autenticação de empregados, registro de pedidos complexos (por peso e unidade), controle de status, gerenciamento de funcionários e exportação de notas fiscais (NFC-e simulada) para PDF.
 
-## ✨ Funcionalidades Principais
+##  Funcionalidades Principais
 
 * **Autenticação:** Login e cadastro de empregados com diferentes níveis de acesso (`COMUM` e `ADMIN`).
 * **Controle de Pedidos:** Registro de pedidos por peso, por unidade (edredons) e pedidos múltiplos.
