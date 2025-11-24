@@ -1,0 +1,24 @@
+# ARQUIVOS DE BANCO DE DADOS
+lavanderia_terminal.db
+*.sqlite
+*.db
+
+# ARQUIVOS GERADOS PELO PYTHON/CACHE
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+pip-log.txt
+pip-delete-this-arg.txt
+
+# ARQUIVOS DE SISTEMA E TEMPORÁRIOS
+*~
+.DS_Store
+Thumbs.db
+
+# ARQUIVOS DE LOG E PDF GERADOS
+*.log
+*.pdf
